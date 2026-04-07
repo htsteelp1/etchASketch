@@ -9,5 +9,4 @@
 .gridItem {
     background-color: yellow;
     width: calc(100%/16);
-    height: calc(100%/16);
 }
